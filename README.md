@@ -50,7 +50,7 @@ The system is designed to handle various real-world scenarios like cold-start pr
 
 ---
 
-## 📊 Model Performance
+## Model Performance
 
 ### Recommendation Models Evaluation (on 1,000 products sample):
 
@@ -72,7 +72,7 @@ The system is designed to handle various real-world scenarios like cold-start pr
 
 ---
 
-## 🚀 Installation & Usage
+## Installation & Usage
 
 ### Prerequisites
 - Python 3.8+
@@ -111,7 +111,7 @@ Launch web application:
 ```bash
 streamlit run appstreamlit.py
 ```
-## 🔬 Methodology Details
+## Methodology Details
 
 ### Data Processing:
 - **Web Scraping Challenges:** Addressed Amazon's anti-bot protections by using McAuley Lab's curated datasets
@@ -131,7 +131,7 @@ streamlit run appstreamlit.py
 
 ---
 
-## 📈 Results & Insights
+## Results & Insights
 
 - **Content-based filtering** performs best on small datasets with rich product descriptions
 - **Collaborative filtering** requires substantial user interaction data to be effective
