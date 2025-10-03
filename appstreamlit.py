@@ -154,7 +154,7 @@ st.markdown("""
         margin: 0.2rem 0;
     }
 </style>
-""", unsafe_allow_html=True)
+""", unsafe_allow_html=True) 
 
 # Fonction de chargement des métadonnées avec images
 @st.cache_data(show_spinner=False)
@@ -301,7 +301,7 @@ def main():
     
     # Sidebar pour les paramètres
     with st.sidebar:
-        st.image("Amazon_2024.svg.png", width=110)
+        st.image("Amazon.png", width=110)
 
         st.markdown("## Paramètres")
         
