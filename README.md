@@ -1,5 +1,19 @@
 # Multi-Model Recommendation System for Amazon
+---
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apache&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-FDCB6E?style=for-the-badge)
+![NLP](https://img.shields.io/badge/NLP-6C5CE7?style=for-the-badge)
+![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Surprise](https://img.shields.io/badge/Surprise-FF6F61?style=for-the-badge)
+![NLTK](https://img.shields.io/badge/NLTK-9B59B6?style=for-the-badge)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Data Visualization](https://img.shields.io/badge/Data_Visualization-FDCB6E?style=for-the-badge)
+![Recommender System](https://img.shields.io/badge/Recommender_System-8338EC?style=for-the-badge)
+![Sentiment Analysis](https://img.shields.io/badge/Sentiment_Analysis-FF6B6B?style=for-the-badge)
 
+---
 ## Project Overview
 
 This project involves the design, implementation, and deployment of an **intelligent and modular recommendation system** for Amazon products. It integrates **four different recommendation approaches**, along with a **customer review sentiment analysis module**, all accessible through an **interactive web interface** built with Streamlit.
